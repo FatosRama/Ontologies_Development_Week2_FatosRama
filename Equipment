@@ -1,0 +1,6 @@
+Equipment
+
+Definition: Equipment name. Machine of one equipment type that can execute certain production (or measurement) steps.
+
+Superclass / subclass relationship: Equipment rdfs: subClassOf Cluster
+
