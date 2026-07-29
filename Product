@@ -1,0 +1,17 @@
+Product 
+
+Definition: A product is any tangible output or service that is a result of a process and that is intended for delivery to a customer or end user. A product is something that is produced with effort (e.g. by mechanical or industrial processes) and sold to a customer. A product is either tangible (physical product) or intangible (service). A solution is a combination of products which is sold to a customer. Thereby, a solution solves a problem or fulfills a customer need. The superclass of all classes describing products or services types, either by nature or purpose. Examples for such subclasses are "TV set", "vacuum cleaner", etc. An instance of this class can be either an actual product or service (gr:Individual), a placeholder instance for unknown instances of a mass-produced commodity (gr:SomeItems), or a model / prototype specification (gr:ProductOrServiceModel). When in doubt, use gr:SomeItems. Examples: a) MyCellphone123, i.e. my personal, tangible cell phone (gr:Individual) b) Siemens1234, i.e. the Siemens cell phone make and model 1234 (gr:ProductOrServiceModel) c) dummyCellPhone123 as a placeholder for actual instances of a certain kind of cell phones (gr:SomeItems)
+
+Superclass/subclass relationship: 
+Product_Group rdfs: subClassOf Product
+Non_Shippable_Product rdfs: subClassOf Product
+Stock_Keeping_Unit rdfs: subclassOf Product
+Product rdfs: subClassOf Product_Lobe
+Product_Line rdfs: subClassOf Product
+Not_Released_Product rdfs: subClassOf Product
+Sales_Product rdfs: subClassOf Product
+Physical_Product rdfs: subClassOf Product
+Finished_Product rdfs: subClassOf Product
+Product_Class rdfs: subClassOf Product
+Product_Number rdfs: subClassOf Product
+
