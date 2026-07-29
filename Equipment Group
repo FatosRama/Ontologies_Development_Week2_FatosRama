@@ -1,5 +1,0 @@
-Equipment Group
-
-Definition: Each machine is allocated to a group of machines doing similar processes. THe equipment groups are described and allocated in the master entity "Equipment Group" (master entity). 
-
-Superclass/subclass relationship: Equipment_Group rdfs: subClassOf Semiconductor_Development_Lobe.
