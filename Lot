@@ -1,0 +1,8 @@
+Lot
+
+Definition: Manufacturing lot details
+
+Superclass/subclass relationship:
+Assembly_Lot rdfs: subClassOf Lot
+Lot rdfs: subClassOf Quality_Management_Lobe
+Diffusion_Batch rdfs: subClassOf Lot
